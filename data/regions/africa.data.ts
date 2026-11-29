@@ -42,7 +42,7 @@ export const africaPhotos: PhotoProps[] = [
   {
     src: '/images/africa/dawara5.jpg',
     alt: 'Damara Portrait in Namibia',
-    title: "Twyfelfontein",
+    title: 'Twyfelfontein',
     location: 'Namibia',
     spanCol: 8,
     spanRow: 4,
@@ -50,15 +50,15 @@ export const africaPhotos: PhotoProps[] = [
   {
     src: '/images/africa/capetown-devilspeak.jpg',
     alt: 'View of Devil Peak Mountain, Cape Town, South Africa',
-    title: 'Devil\'s Peak',
+    title: "Devil's Peak",
     location: 'South Africa',
     spanCol: 4,
     spanRow: 3,
   },
   {
     src: '/images/africa/tk_cape_town_1.jpg',
-    alt: 'Cape Town Lion\'s Head',
-    title: 'Lion\'s Head',
+    alt: "Cape Town Lion's Head",
+    title: "Lion's Head",
     location: 'Cape Town, South Africa',
     spanCol: 8,
     spanRow: 4,
@@ -95,7 +95,7 @@ export const africaPhotos: PhotoProps[] = [
   },
   //new section begins here
   {
-    src: '/images/africa/damara_boy.jpg', 
+    src: '/images/africa/damara_boy.jpg',
     alt: 'Damara Kid in Namibia',
     title: 'Twyfelfontein',
     location: 'Namibia',
@@ -142,7 +142,7 @@ export const africaPhotos: PhotoProps[] = [
     spanCol: 4,
     spanRow: 4,
   },
-    {
+  {
     src: '/images/africa/fishriver_restaurant.jpg',
     alt: 'Moody Light at the fish river canyon in Namibia',
     title: 'Fish River Canyon',
@@ -323,8 +323,8 @@ export const africaPhotos: PhotoProps[] = [
   },
   {
     src: '/images/africa/chapman.jpg',
-    alt: 'Chapman\'s Peak',
-    title: 'Chapman\'s Peak',
+    alt: "Chapman's Peak",
+    title: "Chapman's Peak",
     location: 'South Africa',
     spanCol: 6,
     spanRow: 4,
@@ -339,8 +339,8 @@ export const africaPhotos: PhotoProps[] = [
   },
   {
     src: '/images/africa/sourcedargent2.jpg',
-    alt: 'Another view of the granite formations at Source d’Argent',
-    title: 'Source d\'Argent',
+    alt: 'Another view of the granite formations, Source d’Argent',
+    title: "Source d'Argent",
     location: 'Seychelles',
     spanCol: 8,
     spanRow: 4,
