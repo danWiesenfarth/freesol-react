@@ -90,7 +90,7 @@ export const regionsData: PhotoProjectPreview[] = [
     description: 'Deserts to lush forests',
     thumbnail: '/images/oceania/tipanier_sailboat.jpg',
     alt: 'a male lion',
-    src: '/continents/oceania',
+    src: '/regions/oceania',
     imageSettings: {
       focalPoint: {
         desktop: '50% 50%',

@@ -5,7 +5,7 @@ import { regionsData } from '@/data/regions/regions.data';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export default function ContinentsPage() {
+export default function RegionsPage() {
   return (
     <main>
       <section className='w-full px-4 lg:px-10'>
