@@ -160,7 +160,7 @@ export const africaPhotos: PhotoProps[] = [
     spanRow: 4,
   },
   {
-    src: '/images/africa/Saskia_Hängeding.jpg',
+    src: '/images/africa/saskia_portrait.jpg',
     alt: 'Portrait in Namibia',
     title: 'Kalahari',
     location: 'Namibia',
@@ -249,7 +249,7 @@ export const africaPhotos: PhotoProps[] = [
     spanRow: 4,
   },
   {
-    src: '/images/africa/male_lion_2.jpg',
+    src: '/images/africa/male_lion_3.jpg',
     alt: 'Male lion in Botlierskop Game Reserve',
     title: 'Botlierskop Game Reserve',
     location: 'South Africa',
