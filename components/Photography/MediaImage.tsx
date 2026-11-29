@@ -9,6 +9,7 @@ interface MediaImageProps {
   quality?: number;
   className?: string;
   priority?: boolean;
+  onLoad?: React.ReactEventHandler<HTMLImageElement>;
 }
 
 export default function MediaImage({
@@ -19,6 +20,7 @@ export default function MediaImage({
   quality = 90,
   className = '',
   priority = false,
+  onLoad,
 }: MediaImageProps) {
   const focalPoint = settings?.focalPoint;
 
@@ -31,6 +33,7 @@ export default function MediaImage({
         sizes={sizes}
         quality={quality}
         preload={priority}
+        onLoad={onLoad}
         className={`media-image object-cover ${className}`}
         style={
           {

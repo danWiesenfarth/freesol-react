@@ -3,6 +3,7 @@ import type { PhotoProps } from '../../data/interfaces/photo.interface';
 
 interface PhotoComponentProps extends PhotoProps {
   sizes?: string;
+  onLoad?: React.ReactEventHandler<HTMLImageElement>;
 }
 
 export default function Photo({
@@ -12,6 +13,7 @@ export default function Photo({
   location,
   imageSettings,
   sizes,
+  onLoad,
 }: PhotoComponentProps) {
   return (
     <div className='group relative h-full w-full overflow-hidden hover:cursor-zoom-in'>
@@ -20,6 +22,7 @@ export default function Photo({
         alt={alt}
         settings={imageSettings}
         sizes={sizes}
+        onLoad={onLoad}
         className='transition-transform duration-700 group-hover:scale-105'
       />
 
