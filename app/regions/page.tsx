@@ -1,7 +1,7 @@
 import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOverview';
 import ChevronLeft from '@/components/UI/ChevronLeft';
 
-import { continentsData } from '@/data/continents/continents.data';
+import { regionsData } from '@/data/regions/regions.data';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -19,7 +19,7 @@ export default function ContinentsPage() {
           </Link>
 
           <div>
-            <h1 className='text-4xl font-semibold'>Continents</h1>
+            <h1 className='text-4xl font-semibold'>Regions</h1>
             <span className='text-zinc-600 font-sans-alt hidden md:block'>
               Explore by Destination
             </span>
@@ -27,15 +27,15 @@ export default function ContinentsPage() {
         </div>
 
         <ol className='flex flex-col my-4 gap-2 md:grid md:grid-cols-2'>
-          {continentsData.map((continent) => (
-            <li key={continent.src}>
+          {regionsData.map((region) => (
+            <li key={region.src}>
               <Link
-                href={continent.src}
+                href={region.src}
                 className='group relative block h-96 md:h-128 w-full overflow-hidden rounded'
               >
                 <Image
-                  src={continent.thumbnail}
-                  alt={continent.title}
+                  src={region.thumbnail}
+                  alt={region.title}
                   fill
                   sizes='100vw'
                   className='object-cover transition-transform duration-700 group-hover:scale-105'
@@ -45,7 +45,7 @@ export default function ContinentsPage() {
 
                 <div className='absolute inset-0 flex items-end p-6 lg:p-10'>
                   <h2 className='text-3xl font-semibold text-white'>
-                    {continent.title}
+                    {region.title}
                   </h2>
                 </div>
               </Link>
@@ -55,7 +55,7 @@ export default function ContinentsPage() {
       </section>
 
       <section className='mt-10  w-full px-4 lg:px-10'>
-        <ProjectsOverview content={continentsData} />
+        <ProjectsOverview content={regionsData} />
       </section>
     </main>
   );

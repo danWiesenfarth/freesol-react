@@ -2,7 +2,7 @@ import Layout from '@/components/Layout/Layout';
 import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOverview';
 import ChevronLeft from '@/components/UI/ChevronLeft';
 import { collectionsData } from '@/data/collections/collection.data';
-import { continentsData } from '@/data/continents/continents.data';
+import { regionsData } from '@/data/regions/regions.data';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -53,7 +53,7 @@ export default function CollectionsPage() {
             </li>
           ))}
         </ol>
-        <ProjectsOverview content={continentsData} />
+        <ProjectsOverview content={regionsData} />
       </Layout>
     </main>
   );

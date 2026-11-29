@@ -5,7 +5,7 @@ import { heroContent } from '@/data/pages.data';
 import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOverview';
 import Layout from '@/components/Layout/Layout';
 import { collectionsData } from '@/data/collections/collection.data';
-import { africaPhotos } from '@/data/continents/africa.data';
+import { africaPhotos } from '@/data/regions/africa.data';
 
 export default function AfricaPage() {
   return (

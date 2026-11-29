@@ -5,7 +5,7 @@ import Layout from '@/components/Layout/Layout';
 import Soundtrack from '@/components/Spotify/Soundtrack';
 
 import { heroContent } from '@/data/pages.data';
-import { continentsData } from '@/data/continents/continents.data';
+import { regionsData } from '@/data/regions/regions.data';
 
 import {
   savannahWildlife,
@@ -38,7 +38,7 @@ export default function SavannahWildlife() {
         )}
         <PhotoGrid photos={savannahWildlife} />
 
-        <ProjectsOverview content={continentsData} />
+        <ProjectsOverview content={regionsData} />
       </Layout>
     </main>
   );

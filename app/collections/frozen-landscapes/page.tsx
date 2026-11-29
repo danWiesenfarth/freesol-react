@@ -6,7 +6,7 @@ import {
 import Hero from '@/components/Layout/landing-page/Hero';
 import { heroContent } from '@/data/pages.data';
 import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOverview';
-import { continentsData } from '@/data/continents/continents.data';
+import { regionsData } from '@/data/regions/regions.data';
 import Layout from '@/components/Layout/Layout';
 import Soundtrack from '@/components/Spotify/Soundtrack';
 
@@ -37,7 +37,7 @@ export default function FrozenLandscapes() {
           </div>
         )}
         <PhotoGrid photos={frozenLandscapes} />
-        <ProjectsOverview content={continentsData} />
+        <ProjectsOverview content={regionsData} />
       </Layout>
     </main>
   );

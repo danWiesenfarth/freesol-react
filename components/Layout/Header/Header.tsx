@@ -9,7 +9,7 @@ import Logo from '@/components/UI/Logo';
 import MenuToggle from '@/components/UI/MenuToggle';
 import ProjectMenu from './ProjectMenu';
 
-import { continentsData } from '@/data/continents/continents.data';
+import { regionsData } from '@/data/regions/regions.data';
 import { collectionsData } from '@/data/collections/collection.data';
 
 // Pages with dark hero backgrounds that need light text.
@@ -25,7 +25,7 @@ export default function Header() {
   const isLightHeader =
     lightHeaderRoutes.includes(pathname) ||
     pathname.startsWith('/collections/') ||
-    pathname.startsWith('/continents/');
+    pathname.startsWith('/regions/');
 
   const headerColor = scrolled
     ? 'text-zinc-900'
@@ -89,7 +89,7 @@ export default function Header() {
           </Link>
         </div>
 
-        <nav className='mr-36'>
+        <nav className='mr-48'>
           <ol className='flex gap-6 text-xl font-medium'>
             <li className='relative group'>
               <div className={navLinkClasses}>Collections</div>
@@ -110,7 +110,7 @@ export default function Header() {
             </li>
 
             <li className='relative group'>
-              <div className={navLinkClasses}>Continents</div>
+              <div className={navLinkClasses}>Regions</div>
 
               <div
                 className={`
@@ -121,9 +121,9 @@ export default function Header() {
                 `}
               >
                 <ProjectMenu
-                  content={continentsData.slice(0, 3)}
+                  content={regionsData.slice(0, 3)}
                   buttonVisible
-                  buttonLink='/continents'
+                  buttonLink='/regions'
                   isLightHeader={!isLightHeader}
                 />
               </div>
@@ -216,11 +216,11 @@ export default function Header() {
 
             <Link
               className='shrink-0 px-8 py-8 flex justify-between items-center'
-              href='/continents'
+              href='/regions'
               onClick={() => setMenuOpen(false)}
             >
               <span className='text-zinc-400 text-xl font-sans-alt'>02</span>
-              <span className='text-4xl font-medium'>Continents</span>
+              <span className='text-4xl font-medium'>Regions</span>
             </Link>
 
             <Link

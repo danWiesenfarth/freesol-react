@@ -9,7 +9,7 @@ import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOvervi
 import Image from 'next/image';
 import Link from 'next/link';
 import { heroContent } from '@/data/pages.data';
-import { continentsData } from '@/data/continents/continents.data';
+import { regionsData } from '@/data/regions/regions.data';
 import ChevronRight from '@/components/UI/ChevronRight';
 import Layout from '@/components/Layout/Layout';
 
@@ -19,7 +19,7 @@ export default function Home() {
       <Hero heroContent={heroContent.home} />
       <Layout>
         <section className='mt-10 w-full'>
-          <div className='flex flex-col gap-1'>
+          {/*<div className='flex flex-col gap-1'>
             <h2 className='text-3xl uppercase font-semibold'>
               The Frozen Collection
             </h2>
@@ -29,7 +29,7 @@ export default function Home() {
               erat, sed diam voluptua. At vero eos et accusam et justo duo
               dolores et ea rebum.
             </p>
-          </div>
+          </div>*/}
           <PhotoGrid photos={latestCollection} />
           <div className='h-px w-full bg-zinc-200 mt-8 mb-4'></div>
         </section>
@@ -67,7 +67,7 @@ export default function Home() {
           </div>
         </section>
 
-        <ProjectsOverview content={continentsData} />
+        <ProjectsOverview content={regionsData} />
       </Layout>
     </main>
   );

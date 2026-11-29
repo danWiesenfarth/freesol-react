@@ -1,18 +1,17 @@
 import Hero from '@/components/Layout/landing-page/Hero';
 import { heroContent } from '@/data/pages.data';
 import PhotoGrid from '@/components/Photography/PhotoGrid';
-import { americaPhotos } from '@/data/continents/america.data';
 import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOverview';
 import { collectionsData } from '@/data/collections/collection.data';
 import Layout from '@/components/Layout/Layout';
-import { frozenLandscapes } from '@/data/collections/frozen-landscape.data';
+import { asiaPhotos } from '@/data/regions/asia.data';
 
-export default function AntarcticaPage() {
+export default function AsiaPage() {
   return (
     <main>
-      <Hero heroContent={heroContent.antarctica} />
+      <Hero heroContent={heroContent.asia} />
       <Layout>
-        <PhotoGrid photos={frozenLandscapes} />
+        <PhotoGrid photos={asiaPhotos} />
         <ProjectsOverview content={collectionsData} />
       </Layout>
     </main>
