@@ -347,7 +347,7 @@ export const africaPhotos: PhotoProps[] = [
   },
   {
     src: '/images/africa/valmer3.jpg',
-    alt: 'Valmer Resort Seychelles',
+    alt: 'Valmer Resort, Seychelles',
     title: 'Valmer Resort',
     location: 'Seychelles',
     spanCol: 8,
