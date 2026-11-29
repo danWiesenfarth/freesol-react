@@ -1,12 +1,12 @@
 import type { PhotoProjectPreview } from '../interfaces/photo.interface';
 
-export const continentsData: PhotoProjectPreview[] = [
+export const regionsData: PhotoProjectPreview[] = [
   {
     title: 'Africa',
     description: 'Deserts to lush forests',
     thumbnail: '/images/africa/tk_cape_town_1.jpg',
     alt: 'a male lion',
-    src: '/continents/africa',
+    src: '/regions/africa',
     imageSettings: {
       focalPoint: {
         desktop: '50% 40%',
@@ -20,7 +20,7 @@ export const continentsData: PhotoProjectPreview[] = [
     description: 'Deserts to lush forests',
     thumbnail: '/images/america/mexico_road.jpg',
     alt: 'a male lion',
-    src: '/continents/america',
+    src: '/regions/america',
     imageSettings: {
       focalPoint: {
         desktop: '50% 50%',
@@ -34,7 +34,7 @@ export const continentsData: PhotoProjectPreview[] = [
     description: 'Deserts to lush forests',
     thumbnail: '/images/arctic/aurora_wallpaper.jpg',
     alt: 'a male lion',
-    src: '/continents/arctic',
+    src: '/regions/arctic',
     imageSettings: {
       focalPoint: {
         desktop: '50% 40%',
@@ -48,7 +48,7 @@ export const continentsData: PhotoProjectPreview[] = [
     description: 'Deserts to lush forests',
     thumbnail: '/images/antarctica/Port_Lockroy.jpg',
     alt: 'a male lion',
-    src: '/continents/antarctica',
+    src: '/regions/antarctica',
     imageSettings: {
       focalPoint: {
         desktop: '50% 50%',
@@ -62,7 +62,7 @@ export const continentsData: PhotoProjectPreview[] = [
     description: 'Deserts to lush forests',
     thumbnail: '/images/asia/biglagoon4.jpg',
     alt: 'a male lion',
-    src: '/continents/asia',
+    src: '/regions/asia',
     imageSettings: {
       focalPoint: {
         desktop: '50% 50%',
@@ -76,7 +76,7 @@ export const continentsData: PhotoProjectPreview[] = [
     description: 'Deserts to lush forests',
     thumbnail: '/images/europe/SeaOfClouds.jpg',
     alt: 'a male lion',
-    src: '/continents/europe',
+    src: '/regions/europe',
     imageSettings: {
       focalPoint: {
         desktop: '50% 50%',

@@ -16,7 +16,7 @@ export default function Footer() {
                 <Link href='/'>Collections</Link>
               </li>
               <li className=' font-sans-alt text-zinc-700 hover:underline'>
-                <Link href='/'>Continents</Link>
+                <Link href='/'>Regions</Link>
               </li>
               <li className=' font-sans-alt text-zinc-700 hover:underline'>
                 <Link href='/'>Gallery</Link>

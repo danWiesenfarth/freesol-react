@@ -33,7 +33,7 @@ export default function ProjectMenu({
           ${
             lightMenu
               ? 'bg-zinc-100 backdrop-blur-md shadow-sm text-zinc-900 rounded-t-none'
-              : 'bg-zinc-200/20 backdrop-blur-md text-zinc-200'
+              : 'bg-zinc-200/70 backdrop-blur-md text-zinc-900'
           }
         `}
       >
@@ -55,7 +55,7 @@ export default function ProjectMenu({
                 <p
                   className={`
                     text-sm transition-colors duration-500 font-sans-alt
-                    ${lightMenu ? 'text-zinc-500' : 'text-zinc-200'}
+                    ${lightMenu ? 'text-zinc-500' : 'text-zinc-500'}
                   `}
                 >
                   {project.description}
