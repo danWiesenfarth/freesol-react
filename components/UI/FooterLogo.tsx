@@ -50,7 +50,7 @@ export default function FooterLogo({ className }: Logo) {
           width='1015.64'
           height='185.68'
           filterUnits='userSpaceOnUse'
-          color-interpolation-filters='sRGB'
+          colorInterpolationFilters='sRGB'
         >
           <feFlood floodOpacity='0' result='BackgroundImageFix' />
           <feBlend
