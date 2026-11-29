@@ -55,7 +55,7 @@ export default function ProjectMenu({
                 <p
                   className={`
                     text-sm transition-colors duration-500 font-sans-alt
-                    ${lightMenu ? 'text-zinc-500' : 'text-zinc-500'}
+                    ${lightMenu ? 'text-zinc-500' : 'text-zinc-600'}
                   `}
                 >
                   {project.description}
