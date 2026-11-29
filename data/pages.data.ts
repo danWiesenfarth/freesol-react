@@ -99,8 +99,8 @@ export const heroContent = {
 
   asia: {
     title: 'Asia',
-    subtitle: 'Asia',
-    description: 'Asia',
+    subtitle: '',
+    description: '',
     media: {
       type: 'image',
       src: '/images/asia/biglagoon4.jpg',
