@@ -5,6 +5,7 @@ import { heroContent } from '@/data/pages.data';
 import ProjectsOverview from '@/components/Layout/project-preview/ProjectsOverview';
 import { continentsData } from '@/data/continents/continents.data';
 import Layout from '@/components/Layout/Layout';
+import Soundtrack from '@/components/Spotify/Soundtrack';
 
 export default function EyeInTheSky() {
   return (
@@ -12,7 +13,7 @@ export default function EyeInTheSky() {
       <Hero heroContent={heroContent.eyeInTheSky} />
       <Layout>
         <section className='mt-10 w-full'>
-          <p className='font-sans-alt font-medium leading-tight text-xl text-zinc-500 max-w-[55ch] text-pretty'>
+          {/*<p className='font-sans-alt font-medium leading-tight text-xl text-zinc-500 max-w-[55ch] text-pretty'>
             Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
             nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
             erat, sed diam voluptua. At vero eos et accusam et justo duo dolores
@@ -22,7 +23,7 @@ export default function EyeInTheSky() {
             et dolore magna aliquyam erat, sed diam voluptua. At vero eos et
             accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren,
             no sea takimata sanctus est Lorem ipsum dolor sit amet.
-          </p>
+          </p>*/}
 
           <PhotoGrid photos={frozenLandscapes} />
         </section>

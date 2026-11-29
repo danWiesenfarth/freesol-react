@@ -142,10 +142,12 @@ export default function Header() {
                 Gallery
               </Link>
             </li>
-
-            <li className={navLinkClasses}>
-              <Link href='/shop'>Shop</Link>
-            </li>
+            {/*
+            <li>
+              <Link className='text-zinc-300 cursor-not-allowed' href='/shop'>
+                Shop
+              </Link>
+            </li>*/}
 
             <li className={navLinkClasses}>
               <Link href='/about'>About</Link>
@@ -236,21 +238,21 @@ export default function Header() {
               </div>
             </Link>
 
-            <Link
+            {/*<Link
               className='shrink-0 px-8 py-8 flex justify-between items-center'
               href='/shop'
               onClick={() => setMenuOpen(false)}
             >
               <span className='text-zinc-400 text-xl font-sans-alt'>04</span>
               <span className='text-4xl font-medium'>Shop</span>
-            </Link>
+            </Link>*/}
 
             <Link
               className='shrink-0 px-8 py-8 flex justify-between items-center'
               href='/about'
               onClick={() => setMenuOpen(false)}
             >
-              <span className='text-zinc-400 text-xl font-sans-alt'>05</span>
+              <span className='text-zinc-400 text-xl font-sans-alt'>04</span>
               <span className='text-4xl font-medium'>About</span>
             </Link>
           </nav>
